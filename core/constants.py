@@ -29,6 +29,9 @@ class SupportedGame(LabelChoices):
     RETRO_SPEED2 = 'retro_speed2', 'Retro Speed2'
     MOBILE_LEGENDS = 'mobile_legends', 'Mobile Legends'
     FRUIT_SLICE = 'fruit_slice', 'Fruit Slice'
+    CARROM_POOL = 'carrom pool', 'Carrom Pool'
+    CHESS = 'chess', 'Chess'
+
 
 class EventType(LabelChoices):
     SHOW = 'show', 'SHOWS'
